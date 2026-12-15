@@ -1,8 +1,8 @@
 # DI Master Grade v1 - Calibrated 65³ Digital Intermediate 3D LUT
 
-**DI Master Grade v1** (`DI_Master_Grade_v1.cube`) is a finishing-grade **65×65×65 (`274,625`-node) 3D Lookup Table** engineered for Digital Intermediate (DI) color finishing, color-managed AI imaging pipelines, and theatrical/commercial NLE workflows.
+**DI Master Grade v1** (`BABUL-DI-Master-Grade-v1.cube`) is a finishing-grade **65×65×65 (`274,625`-node) 3D Lookup Table** engineered for Digital Intermediate (DI) color finishing, color-managed AI imaging pipelines, and theatrical/commercial NLE workflows.
 
-> **Direct Download:** Click [`BABUL-DI-Master-Grade-v1.cube`](DI_Master_Grade_v1.cube) (or use the **Raw** button on the file page) to download the full-precision `65³` 3D LUT.
+> **Direct Download:** Click [`BABUL-DI-Master-Grade-v1.cube`](BABUL-DI-Master-Grade-v1.cube) (or use the **Raw** button on the file page) to download the full-precision `65³` 3D LUT.
 
 ![Empirical Calibration Verification](lut_preview_check.png)
 *Empirical validation on reference frame `babul_004`: **Left:** Unprocessed Raw source | **Center:** `BABUL-DI-Master-Grade-v1.cube` applied | **Right:** Ground-truth DI finishing target.*
@@ -34,7 +34,7 @@ Unlike conventional LUTs built from heuristic S-curves or single-frame histogram
 
 | Parameter | Specification / Measured Value |
 | :--- | :--- |
-| **LUT File** | `DI_Master_Grade_v1.cube` |
+| **LUT File** | `BABUL-DI-Master-Grade-v1.cube` |
 | **Lattice Resolution** | `65 × 65 × 65` (`274,625` 3D grid vertices, 32-bit float precision) |
 | **Domain & Format** | Adobe / Iridas `.cube` (`DOMAIN_MIN 0.0 0.0 0.0`, `DOMAIN_MAX 1.0 1.0 1.0`) |
 | **Calibration Sample Coverage** | `50` reference pairs (`7,398,400` pixels / `5,286,524` unique 10-bit RGB nodes) |
@@ -45,11 +45,11 @@ Unlike conventional LUTs built from heuristic S-curves or single-frame histogram
 
 ## Integration & Recommended Intensity
 
-`DI_Master_Grade_v1.cube` adheres strictly to the standard 3D `.cube` specification and operates natively in Rec.709 / sRGB `[0.0, 1.0]` workflows:
+`BABUL-DI-Master-Grade-v1.cube` adheres strictly to the standard 3D `.cube` specification and operates natively in Rec.709 / sRGB `[0.0, 1.0]` workflows:
 
-- **DaVinci Resolve:** Copy `DI_Master_Grade_v1.cube` into your Resolve `LUT` directory, refresh lists in *Project Settings → Color Management*, and apply via a **3D LUT** node (`0.75–1.00` key output gain).
+- **DaVinci Resolve:** Copy `BABUL-DI-Master-Grade-v1.cube` into your Resolve `LUT` directory, refresh lists in *Project Settings → Color Management*, and apply via a **3D LUT** node (`0.75–1.00` key output gain).
 - **Adobe Premiere Pro & After Effects:** Load via *Lumetri Color → Creative → Look → Browse* (`75%–100%` intensity).
-- **ComfyUI:** Place `DI_Master_Grade_v1.cube` inside `ComfyUI/models/luts/` and apply at the end of your image or video generation graph using any standard `Apply LUT` node (`strength: 0.80–1.00`).
+- **ComfyUI:** Place `BABUL-DI-Master-Grade-v1.cube` inside `ComfyUI/models/luts/` and apply at the end of your image or video generation graph using any standard `Apply LUT` node (`strength: 0.80–1.00`).
 - **Foundry Nuke, Baselight & Assimilate Scratch:** Load directly via standard `Vectorfield` / `3D LUT` operators.
 
 ---
