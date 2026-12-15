@@ -2,10 +2,10 @@
 
 **DI Master Grade v1** (`DI_Master_Grade_v1.cube`) is a finishing-grade **65×65×65 (`274,625`-node) 3D Lookup Table** engineered for Digital Intermediate (DI) color finishing, color-managed AI imaging pipelines, and theatrical/commercial NLE workflows.
 
-> **Direct Download:** Click [`DI_Master_Grade_v1.cube`](DI_Master_Grade_v1.cube) (or use the **Raw** button on the file page) to download the full-precision `65³` 3D LUT.
+> **Direct Download:** Click [`BABUL-DI-Master-Grade-v1.cube`](DI_Master_Grade_v1.cube) (or use the **Raw** button on the file page) to download the full-precision `65³` 3D LUT.
 
 ![Empirical Calibration Verification](lut_preview_check.png)
-*Empirical validation on reference frame `babul_004`: **Left:** Unprocessed Raw source | **Center:** `DI_Master_Grade_v1.cube` applied | **Right:** Ground-truth DI finishing target.*
+*Empirical validation on reference frame `babul_004`: **Left:** Unprocessed Raw source | **Center:** `BABUL-DI-Master-Grade-v1.cube` applied | **Right:** Ground-truth DI finishing target.*
 
 ---
 
