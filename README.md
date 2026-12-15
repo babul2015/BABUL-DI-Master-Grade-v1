@@ -1,4 +1,4 @@
-# DI Master Grade v1 — Calibrated 65³ Digital Intermediate 3D LUT
+# DI Master Grade v1 - Calibrated 65³ Digital Intermediate 3D LUT
 
 **DI Master Grade v1** (`DI_Master_Grade_v1.cube`) is a finishing-grade **65×65×65 (`274,625`-node) 3D Lookup Table** engineered for Digital Intermediate (DI) color finishing, color-managed AI imaging pipelines, and theatrical/commercial NLE workflows.
 
